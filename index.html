@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SYAHRULNEWERA</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        color: #fff;
+        background: linear-gradient(to bottom, #00111f, #00060a);
+        background-attachment: fixed;
+    }
+
+/* Running text SUPER FIX */
+.running-text-container {
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 1px solid cyan;
+    padding: 8px 0;
+    margin-bottom: 10px;
+    height: 25px; /* FIX: biar teks selalu muncul */
+}
+
+.running-text {
+    display: inline-block;
+    white-space: nowrap;
+    position: relative;
+    left: 100%; /* Mulai dari kanan */
+    animation: runText 19s linear infinite;
+    color: cyan;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+@keyframes runText {
+    0%   { left: 100%; }
+    100% { left: -100%; }
+}
+
+    /* Welcome Popup */
+    #welcomeBox {
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        z-index: 999;
+        padding: 20px;
+    }
+
+    #welcomeBox h1 {
+        font-size: 22px;
+        color: cyan;
+        margin-bottom: 25px;
+        text-shadow: 0 0 10px cyan;
+    }
+
+    #enterBtn {
+        background: cyan;
+        color: #000;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 0 15px cyan;
+    }
+
+    /* Content container */
+    .content {
+        padding: 20px;
+        padding-bottom: 200px;
+    }
+
+    /* Card style */
+    .card {
+        background: rgba(0, 20, 40, 0.8);
+        border: 1px solid cyan;
+        box-shadow: 0 0 10px cyan;
+        border-radius: 10px;
+        padding: 15px;
+        margin: 20px 0;
+    }
+
+    .title {
+        text-align: center;
+        font-size: 22px;
+        margin-top: 10px;
+        color: cyan;
+        text-shadow: 0 0 10px cyan;
+    }
+
+    .wa-logo {
+        width: 70px;
+        margin: 20px auto;
+        display: block;
+        filter: drop-shadow(0 0 10px cyan);
+    }
+
+    .wa-text {
+        text-align: center;
+        margin-top: 5px;
+        font-size: 14px;
+        color: cyan;
+    }
+
+</style>
+
+</head>
+<body>
+
+<!-- WELCOME SCREEN -->
+<div id="welcomeBox">
+    <h1>SELAMAT DATANG DI WEBSITE SYAHRULNEWERA</h1>
+    <button id="enterBtn" onclick="document.getElementById('welcomeBox').style.display='none'">MASUK</button>
+</div>
+
+<!-- Running Text -->
+<div class="running-text-container">
+    <div class="running-text">SYAHRULNEWERA — CHEAT STORE OFFICIAL — TERPERCAYA 100%</div>
+</div>
+
+<div class="content">
+
+    <h2 class="title">LIST MENU ALL CHEAT SYAHRULNEWERA</h2>
+
+    <!-- HG CHEATS -->
+    <div class="card">
+        <h3 style="color: cyan;">HG CHEATS MOD MENU</h3>
+        <p>• 1 DAY — 25K<br>
+        • 10 DAY — 70K<br>
+        • 20 DAY — 120K<br>
+        • 30 DAY — 250K</p>
+    </div>
+
+    <!-- BR MODS -->
+    <div class="card">
+        <h3 style="color: cyan;">BR MODS MOD MENU (ROOT/NONROOT)</h3>
+        <p>• 1 DAY — 30K<br>
+        • 7 DAY — 60K<br>
+        • 30 DAY — 180K</p>
+    </div>
+
+    <!-- DRIP CLIENT -->
+    <div class="card">
+        <h3 style="color: cyan;">DRIP CLIENT MOD MENU (ROOT/NONROOT)</h3>
+        <p>• 1 DAY — 50K<br>
+        • 7 DAY — 150K<br>
+        • 30 DAY — 350K</p>
+    </div>
+
+    <!-- FLUORITE -->
+    <div class="card">
+        <h3 style="color: cyan;">FLUORITE FF/ML (IOS ONLY)</h3>
+        <p>• 1 DAY — 50K<br>
+        • 7 DAY — 150K<br>
+        • 30 DAY — 350K<br>
+        • GBOX 1 TAHUN — 300K </p>
+    </div>
+
+    <!-- 8 BALL VVIP MODS -->
+    <div class="card">
+        <h3 style="color: cyan;">8 BALL VVIP MODS</h3>
+        <p>• 3 DAY — 50K<br>
+        • 7 DAY — 100K<br>
+        • 30 DAY — 200k</p>
+    </div>
+    
+    <!-- PUBG SOLO ANDROID -->
+    <div class="card">
+        <h3 style="color: cyan;">PUBG SOLO ANDROID</h3>
+        <p>• 1 DAY — 70K<br>
+        • 7 DAY — 150K<br>
+        • 30 DAY — 350K</p>
+    </div>
+
+   <!-- DELTA FORCE SOLO ANDROID -->
+   <div class="card">
+        <h3 style="color: cyan;">DELTA FORCE SOLO ANDROID</h3>
+        <p>• 1 DAY — 70K<br>
+        • 7 DAY — 150K<br>
+        • 30 DAY — 350K</p>
+   </div>
+
+    <!-- Notes -->
+    <div class="card">
+        <p style="color: cyan;">NOTES: Untuk harga cheat lainnya silakan hubungi Admin (SYAHRUL)</p>
+    </div>
+
+    <!-- WhatsApp -->
+    <a href="https://wa.me/62895422540345" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" class="wa-logo">
+    </a>
+    <div class="wa-text">Klik logo WhatsApp untuk chat admin</div>
+
+</div>
+
+</body>
+</html>
